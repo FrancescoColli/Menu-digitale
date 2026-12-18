@@ -2,6 +2,10 @@
 
 Simple web project that simulates a restaurant digital menu.
 
+## Live demo
+
+https://francescocolli.github.io/Menu-digitale/indexen.html
+
 ## Technologies
 - HTML
 - CSS
